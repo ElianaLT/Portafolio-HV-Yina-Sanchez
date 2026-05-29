@@ -1,0 +1,1 @@
+# Portafolio Yina Sánchez\n\nProyecto listo para GitHub y Vercel.
